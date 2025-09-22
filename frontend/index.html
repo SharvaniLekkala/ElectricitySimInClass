@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Electricity App</title>
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<div class="container">
+		<h1>Electricity App</h1>
+		<div class="grid">
+			<section>
+				<h2>Create / Update Class</h2>
+				<form id="class-form">
+					<input type="hidden" id="class-id" />
+					<label>
+						Name
+						<input id="class-name" required />
+					</label>
+					<label>
+						Description
+						<input id="class-desc" />
+					</label>
+					<div class="schedules">
+						<h3>Schedules</h3>
+						<div id="schedules-list"></div>
+						<button type="button" id="add-schedule">Add Schedule</button>
+					</div>
+					<div class="actions">
+						<button type="submit" id="save-class">Save</button>
+						<button type="button" id="reset-form">Reset</button>
+					</div>
+				</form>
+			</section>
+			<section>
+				<h2>Classes</h2>
+				<ul id="classes"></ul>
+			</section>
+		</div>
+
+		<section>
+			<h2>Simulation</h2>
+			<div class="sim-row">
+				<label>
+					Class
+					<select id="sim-class"></select>
+				</label>
+				<label>
+					Date & Time
+					<input type="datetime-local" id="sim-dt" />
+				</label>
+				<button id="run-sim">Check Power</button>
+			</div>
+			<div id="sim-status" class="status">Power: -</div>
+		</section>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
